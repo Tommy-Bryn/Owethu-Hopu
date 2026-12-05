@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "BM ON - Best Movies",
+    "slug": "bmon-best-movies",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "newArchEnabled": true,
+    "android": {
+      "package": "com.bmon.bestmovies",
+      "versionCode": 1
+    }
+  }
+}
